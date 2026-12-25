@@ -1,0 +1,12 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Static HTML site. Files are already in the repo root; there is no
+# package manager, framework, or build step. Homepage is index.htm, which
+# Netlify does not treat as a directory index (only index.html).
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/"
+  to = "/index.htm"
+  status = 200
